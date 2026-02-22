@@ -1,0 +1,62 @@
+.skeleton {
+  background: linear-gradient(
+    105deg,
+    var(--bg-soft) 0%,
+    var(--bg-soft) 40%,
+    var(--border-soft) 50%,
+    var(--bg-soft) 60%,
+    var(--bg-soft) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shine 1.2s ease-in-out infinite;
+  border-radius: var(--radius);
+}
+
+@keyframes skeleton-shine {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.skeleton-block {
+  width: 100%;
+  height: 100%;
+}
+
+.skeleton-line {
+  display: block;
+  border-radius: 4px;
+}
+
+.skeleton-button {
+  border-radius: var(--radius);
+  display: block;
+}
+
+.product-card-skeleton .product-card-image-wrap {
+  position: relative;
+}
+
+.product-card-skeleton-body {
+  padding: 0.875rem 1.125rem 0;
+}
+
+.product-card-skeleton-body .skeleton-line + .skeleton-line {
+  margin-top: 6px;
+}
+
+.product-detail-skeleton-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.product-detail-skeleton-info .skeleton-line {
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .product-detail-skeleton-grid {
+    grid-template-columns: 1fr;
+  }
+}

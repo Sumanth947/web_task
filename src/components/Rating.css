@@ -1,0 +1,31 @@
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.rating-stars {
+  display: inline-flex;
+  gap: 0.15rem;
+}
+
+.rating-star {
+  width: 0.875em;
+  height: 0.875em;
+  border-radius: 2px;
+  background: var(--border);
+}
+
+.rating-star-full {
+  background: var(--accent);
+}
+
+.rating-star-half {
+  background: linear-gradient(90deg, var(--accent) 50%, var(--border) 50%);
+}
+
+.rating-value {
+  font-size: 0.75em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}

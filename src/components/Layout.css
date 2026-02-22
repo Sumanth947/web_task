@@ -1,0 +1,88 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: var(--shadow-sm);
+}
+
+.layout-brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s var(--ease-out);
+}
+
+.layout-brand:hover {
+  color: var(--primary-dark);
+}
+
+.layout-header nav {
+  display: flex;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.layout-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.2s var(--ease-out);
+}
+
+.layout-header nav a:hover {
+  color: var(--primary);
+}
+
+.cart-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-link {
+  position: relative;
+}
+
+.cart-badge {
+  display: inline-block;
+  min-width: 1.25rem;
+  padding: 0.2rem 0.4rem;
+  margin-left: 0.35rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 999px;
+  vertical-align: middle;
+  transition: transform 0.25s var(--ease-spring);
+}
+
+.cart-link:hover .cart-badge {
+  transform: scale(1.08);
+}
+
+.layout-main {
+  flex: 1;
+  padding: 2rem 1.5rem;
+  max-width: 1120px;
+  margin: 0 auto;
+  width: 100%;
+}
